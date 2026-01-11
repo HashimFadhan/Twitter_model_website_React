@@ -1,0 +1,53 @@
+.main-logo {
+  width: 50px;
+  margin-bottom: 15px;
+}
+
+.social-btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.social-btn img {
+  width: 18px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.next-btn {
+  width: 100%;
+  background: #7f00ff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #7f00ff;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.or-text {
+  display: block;
+  margin: 10px 0;
+  color: gray;
+}
